@@ -1,0 +1,11 @@
+Project: Career Guidance Chatbot
+
+Intents: greet, career_details, recommend, skills,
+salary, interview_tips, goodbye
+
+Flow: greet -> ask skills and interests ->
+suggest 3 careers -> answer questions
+
+Careers: Data Scientist, Web Developer, App Developer,
+UI/UX Designer, Cybersecurity Analyst, Cloud Engineer,
+Digital Marketer, Business Analyst, Teacher, Accountant

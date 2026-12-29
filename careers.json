@@ -1,0 +1,42 @@
+{
+  "Data Scientist": {
+    "skills": "Python, statistics, SQL, machine learning",
+    "education": "Degree in CS, maths or similar"
+  },
+  "Web Developer": {
+    "skills": "HTML, CSS, JavaScript, Git",
+    "education": "Degree, diploma or strong portfolio"
+  },
+  "App Developer": {
+    "skills": "Java, Kotlin, Flutter, Git",
+    "education": "Degree, diploma or strong portfolio"
+  },
+  "UI/UX Designer": {
+    "skills": "Figma, design, research, prototyping",
+    "education": "Design degree or course with portfolio"
+  },
+  "Cybersecurity Analyst": {
+    "skills": "networking, Linux, security, Python",
+    "education": "CS/IT degree or certifications"
+  },
+  "Cloud Engineer": {
+    "skills": "cloud, Linux, networking, Docker",
+    "education": "CS/IT degree or cloud certifications"
+  },
+  "Digital Marketer": {
+    "skills": "SEO, content, social media, analytics",
+    "education": "Any degree or marketing course"
+  },
+  "Business Analyst": {
+    "skills": "Excel, SQL, communication, analysis",
+    "education": "Business, IT or similar degree"
+  },
+  "Teacher": {
+    "skills": "communication, teaching, subject knowledge",
+    "education": "Degree plus teaching qualification"
+  },
+  "Accountant": {
+    "skills": "accounting, Excel, tax, attention to detail",
+    "education": "Commerce degree or accounting qualification"
+  }
+}
